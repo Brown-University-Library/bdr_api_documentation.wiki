@@ -6,6 +6,8 @@ The BDR API enables people to create their own web-pages or scripts that can acc
 
 The BDR has a page showing [a few examples] of using the API; this wiki will document more examples, and the jupyter-notebook (experimental) file will enable folk who are familiar with using notebooks to try out the API interactively.
 
+---
+
 [website]: https://repository.library.brown.edu/studio/
 [API]: https://en.wikipedia.org/wiki/API
 [a few examples]: https://repository.library.brown.edu/studio/api-docs/
