@@ -1,10 +1,12 @@
-# Purpose
+# BDR-API Documentation
+
+## Purpose
 
 To experiment with using this wiki for API documentation (to augment the Notebook experimentation).
 
 ---
 
-# Sections
+## Sections
 
 * [[Overview]]
 
