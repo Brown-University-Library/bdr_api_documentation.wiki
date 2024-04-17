@@ -68,6 +68,6 @@ Note that many items are part of collections, another section of the response fo
 [snip]
 ```
 
-A nice thing about the BDR-APIs is that they offer many useful links in the response -- so you're not only offered the `collection-id`, you're given a full url (via `json_uri`) to the api-call for that collection.
+A nice thing about the BDR-APIs is that they offer many useful links in the response -- so you're not only offered the `collection-id`, you're given a full url (via `json_uri`) to the collection-api-call for that collection. (See [[Collection API examples]].)
 
 ---
