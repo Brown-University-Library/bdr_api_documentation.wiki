@@ -5,8 +5,8 @@
 ## Examples
 
 - Query on title with row-definition
-https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25
-Note that although over 100 results are found, only 25 are returned
+	- url: <https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25>
+	- note: although over 100 results are found, only 25 are returned
 
 The search query should be formatted the same way as standard Solr queries
 
