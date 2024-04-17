@@ -4,7 +4,9 @@ url: <https://repository.library.brown.edu/api/collections/>
 
 ## Specific-collections
 
-### Structure: `https://repository.library.brown.edu/api/collections/[ collection-id ]`
+### Structure: 
+
+`https://repository.library.brown.edu/api/collections/[ collection-id ]`
 
 ### Examples
 
