@@ -1,5 +1,7 @@
 ## Item API info
 
+(Be sure to read the `JSON Note` on the [Overview] page.
+
 The item-api returns data about an item, such as primary_title and object_type.
 
 If the item-id is not found, or is a private object, a 403 Forbidden response will be returned.
