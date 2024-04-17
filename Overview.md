@@ -6,7 +6,9 @@ The BDR API enables people to create their own web-pages or scripts that can acc
 
 The BDR has a page showing [a few examples] of using the API; this wiki will document more examples, and the jupyter-notebook (experimental) file will enable folk who are familiar with using notebooks to try out the API interactively.
 
-All of the data returned by the APIs is in [JSON] format.
+__JSON note...__
+
+All of the data returned by the APIs is in [JSON] format -- basically a series of key-value pairs. Though JSON is generally used by computers, you can see from that linked wikipedia page that it _can_ be nicely human-readable. However our API currently only returns JSON as one long string, so it's essential for your experimenting that you install a browser plug it that will automatically format the JSON so that it's comprehensible.
 
 ---
 
