@@ -19,5 +19,9 @@ If the search is successful (even if there are no results), a ‘200 / OK’ res
 
 - Query on title with row-definition
 	- url: <https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25>
-	- note: although over 100 results are found, only 25 are returned
+	- note that although over 100 results are found, only 25 are returned
+	- note that each result shows some 50+ elements of each result. Let's say you really only wanted a link to the item-id,title, and description. You could get those filtered results via: <https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25&fl=pid,primary_title,abstract>
+		- added `&fl=pid,primary_title,abstract`
+	- and to get to the next 25: <https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25&fl=pid,primary_title,abstract&start=25>
+		- added `&start=25` (0 through 24 were the first 25)
 
