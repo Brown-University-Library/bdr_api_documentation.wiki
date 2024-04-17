@@ -8,7 +8,9 @@ The BDR has a page showing [a few examples] of using the API; this wiki will doc
 
 __JSON note...__
 
-All of the data returned by the APIs is in [JSON] format -- basically a series of key-value pairs. Though JSON is generally used by computers, you can see from that linked wikipedia page that it _can_ be nicely human-readable. However our API currently only returns JSON as one long string, so it's essential for your experimenting that you install a browser plug it that will automatically format the JSON so that it's comprehensible.
+All of the data returned by the APIs is in [JSON] format -- basically a series of key-value pairs. Though JSON is generally used by computers, you can see from that linked wikipedia page that it _can_ be nicely human-readable. However our API currently only returns JSON as one long string, so it's essential for your experimenting that you install a browser plug-in/extension that will automatically format the JSON so that it's comprehensible.
+
+Note that different JSON plug-ins have different defaults. Some might sort the JSON key-value pairs, and some may not, so your results accessing these APIs may appear a bit different -- but the essential data will be the same.
 
 ---
 
