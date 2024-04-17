@@ -37,4 +37,37 @@ This will return data like...
 
 This is just the first few lines of some 400+ lines of information.
 
+Note that many items are part of collections, another section of the response for this item-api call is...
+
+```
+[snip]
+"relations": {
+    "hasAnnotation": [ ],
+    "hasDerivation": [ ],
+    "hasDescription": [ ],
+    "hasTranscript": [ ],
+    "hasTranslation": [ ],
+    "hasPart": [ ],
+    "isDerivationOf": [ ],
+    "isVersionOf": [ ],
+    "isTranscriptOf": [ ],
+    "isTranslationOf": [ ],
+    "isMemberOf": [ ],
+    "isPartOf": [ ],
+    "isMemberOfCollection": [
+      {
+        "pid": "bdr:26147",
+        "id": "bdr:26147",
+        "json_uri": ["https://repository.library.brown.edu/api/collections/bdr:26147/"](https://repository.library.brown.edu/api/collections/bdr:26147/),
+        "uri": ["https://repository.library.brown.edu/studio/collections/bdr:26147/"](https://repository.library.brown.edu/studio/collections/bdr:26147/),
+        "db_id": 575,
+        "name": "Lincoln Broadsides",
+        "description": "Brown's Lincoln Broadsides collection comprises an assortment of printed materials intended for broad public distribution in a variety of formats. Within this digital collection you will find, for example: handbills (a single sheet of text intended for wide public distribution), leaftlets (a handbill folded to create multiple leaves), small pamphlets (unbound booklets, typically stapled or sewn), souvenir cards, circulars, broadsheets, brochures.  These materials encompass a relatively wide range of content and often incorporate graphic images as an adjunct to printed text. They range in date from the 1840s through the 1920s, and cover both events in which Lincoln was actually involved and those that revolved around the use of his public image.",
+        "tags": [ ],
+        "thumbnail_url": ["https://repository.library.brown.edu/storage/bdr:26147/thumbnail/"](https://repository.library.brown.edu/storage/bdr:26147/thumbnail/),
+[snip]
+```
+
+A nice thing about the BDR-APIs is that they offer many useful links in the response -- so you're not only offered the `collection-id`, you're given a full url to the api-call for that collection.
+
 ---
