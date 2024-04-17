@@ -1,1 +1,1 @@
-(back to the [wiki-home-page](https://github.com/Brown-University-Library/bdr_api_notebook_project/wiki))
+([wiki-home-page](https://github.com/Brown-University-Library/bdr_api_notebook_project/wiki))
