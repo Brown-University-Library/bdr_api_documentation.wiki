@@ -30,16 +30,9 @@ This will return data like...
   ],
   "rel_object_type_ssi": "image",
   "object_type": "image",
-  "iiif_resource_bsi": true,
-  "rel_is_member_of_collection_ssim": [
-    "bdr:26147"
-  ],
-  "ir_collection_name": [
-    "Brown University Library",
-    "Lincoln Broadsides"
-  ],
-  "depositor": "Center for Digital Scholarship",
 [snip]
 ```
+
+This is just the first few lines of some 400+ lines of information.
 
 ---
