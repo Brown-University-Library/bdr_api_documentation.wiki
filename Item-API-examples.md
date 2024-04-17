@@ -1,6 +1,6 @@
 ## Item API info
 
-(Be sure to read the `JSON Note` on the [[Overview]] page.
+(Be sure to read the `JSON Note` on the [[Overview]] page.)
 
 The item-api returns data about an item, such as primary_title and object_type.
 
