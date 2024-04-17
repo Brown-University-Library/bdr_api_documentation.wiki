@@ -1,6 +1,6 @@
 ## Info
 
-The BDR Search API is based on [Solr], one of the two most popular indexers in the world, so many developers will be familiar with it, and there are many online resources for how to structure queries (one [example-resource[). It doesn't support all of Solr's query features, but does support many useful ones.
+The BDR Search API is based on [Solr], one of the two most popular indexers in the world, so many developers will be familiar with it, and there are many online resources for how to structure queries (one [example-resource]). It doesn't support all of Solr's query features, but does support many useful ones.
 
 If the query is badly formatted, a ‘400 / Bad Request’ response will be returned.
 
