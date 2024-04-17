@@ -6,10 +6,10 @@ To experiment with using this wiki for API documentation (to augment the Noteboo
 
 # Sections
 
-* Overview
+* [[Overview]]
 
-* Item-API examples
+* [[Item-API examples]]
 
-* Collection-API examples
+* [[Collection-API examples]]
 
-* Search-API examples
+* [[Search-API examples]]
