@@ -25,6 +25,10 @@ If the search is successful (even if there are no results), a ‘200 / OK’ res
 	- and to get to the next 25: <https://repository.library.brown.edu/api/search/?q=primary_title:irish&rows=25&fl=pid,primary_title,abstract&start=25>
 		- added `&start=25` (0 through 24 were the first 25)
 
+- Find items in a collection, only returning title and pid
+	- url: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22&fl=primary_title,pid>
+	- sometimes can provide more flexibility to specify the data returned than using the collections-api.
+
 - Find items in a collection where the title does _NOT_ contain the word 'Page'
 	- url: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22%20AND%20-primary_title:*Page*&fl=primary_title,pid>
 	- specifies that only the `primary_title` and `pid` fields are returned.
