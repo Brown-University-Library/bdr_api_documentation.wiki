@@ -28,3 +28,6 @@ If the search is successful (even if there are no results), a ‘200 / OK’ res
 - Find items in a collection where the title does _NOT_ contain the word 'Page'
 	- url: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22%20AND%20-primary_title:*Page*&fl=primary_title,pid>
 	- specifies that only the `primary_title` and `pid` fields are returned.
+
+- Find items in a collection for those items that are _NOT_ part of another collection
+	- url: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22+-rel_is_part_of_ssim:*&fl=primary_title,pid>
