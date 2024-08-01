@@ -35,3 +35,15 @@ If the search is successful (even if there are no results), a ‘200 / OK’ res
 
 - Find items in a collection for those items that are _NOT_ part of another collection
 	- url: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22+-rel_is_part_of_ssim:*&fl=primary_title,pid>
+
+- Real world example where I wanted to find hall-hoag org-items that didn't have a particular data-element
+    - url-human: ```https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:"bdr:wum3gm43" AND 
+-mods_record_info_note_hallhoagorglevelrecord_ssim:"Organization Record" AND -rel_is_part_of_ssim:*```
+    - url encoded and usable: <https://repository.library.brown.edu/api/search/?q=rel_is_member_of_collection_ssim:%22bdr:wum3gm43%22%20AND%20%20-mods_record_info_note_hallhoagorglevelrecord_ssim:%22Organization%20Record%22%20AND%20-rel_is_part_of_ssim:*>
+    - explanation:
+        - is member of hall-hoag collection
+        - does not have a particular record-info-note data-element
+        - is not part-of another object
+    - note: once I add the data-element, the url will return zero items -- this is just a documentation example of how the apis can be useful to find records in need of data-cleanup.
+
+---
