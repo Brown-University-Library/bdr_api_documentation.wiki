@@ -1,6 +1,5 @@
 ## Top-level collections
 Base URL: <https://repository.library.brown.edu/api/collections/>
-Specific-collection structure: https://repository.library.brown.edu/api/collections/[ collection id ]
 
 ## Specific-collections
 
