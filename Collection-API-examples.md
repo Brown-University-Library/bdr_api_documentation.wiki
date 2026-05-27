@@ -1,7 +1,7 @@
 ## Top-level collections
 Base URL: <https://repository.library.brown.edu/api/collections/>
 
-Note: that top url doesn't show all BDR collections -- just the top-level collections.
+Note: this url doesn't show all BDR collections -- just the top-level collections.
 
 ## Specific-collections
 
